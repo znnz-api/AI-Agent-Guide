@@ -1,0 +1,20 @@
+<!-- moxu:guides -->
+# AI Agent 使用指南
+
+[English](README.md) · **简体中文**
+
+Codex、Claude Code、模型接入、MCP 和 Skills 的使用教程与常见问题。
+
+[小绿豆官网](https://mungbean.cc/zh/) · [文档](https://mungbean.cc/zh/doc.html) · [项目仓库](https://github.com/znnz-api/Little-Mungbean)
+
+## 最近更新
+
+- 2026-12-21 · [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
+
+## 文章目录
+
+### Codex
+
+- [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
+
+<!-- /moxu:guides -->

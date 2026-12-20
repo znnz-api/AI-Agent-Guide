@@ -1,0 +1,20 @@
+<!-- moxu:guides -->
+# AI Agent Guide
+
+**English** · [简体中文](README_ZH.md)
+
+Practical guides and troubleshooting for Codex, Claude Code, model providers, MCP servers and skills.
+
+[Little Mungbean](https://mungbean.cc/en/) · [Docs](https://mungbean.cc/en/doc.html) · [Source](https://github.com/znnz-api/Little-Mungbean)
+
+## Latest updates
+
+- 2026-12-21 · [Using `deepseek-v4-pro` in Codex](articles/using-deepseek-v4-pro-in-codex/en/README.md)
+
+## All guides
+
+### Codex
+
+- [Using `deepseek-v4-pro` in Codex](articles/using-deepseek-v4-pro-in-codex/en/README.md)
+
+<!-- /moxu:guides -->
