@@ -3,7 +3,7 @@
 
 **English** · [简体中文](README_ZH.md)
 
-Practical guides and troubleshooting for Codex, Claude Code, model providers, MCP servers and skills.
+Practical guides and troubleshooting for Codex, Antigravity, Claude Code, model providers, MCP servers and skills.
 
 [Little Mungbean](https://mungbean.cc/en/) · [Docs](https://mungbean.cc/en/doc.html) · [Source](https://github.com/znnz-api/Little-Mungbean)
 
