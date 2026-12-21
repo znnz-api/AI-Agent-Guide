@@ -3,7 +3,7 @@
 
 [English](README.md) · **简体中文**
 
-Codex、Claude Code、模型接入、MCP 和 Skills 的使用教程与常见问题。
+Codex、Claude Code、Antigravity、模型接入、MCP 和 Skills 的使用教程与常见问题。
 
 [小绿豆官网](https://mungbean.cc/zh/) · [文档](https://mungbean.cc/zh/doc.html) · [项目仓库](https://github.com/znnz-api/Little-Mungbean)
 
