@@ -9,12 +9,17 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ## 最近更新
 
+- 2026-12-21 · [小绿豆按 API Key 查看 Token 用量指南](articles/viewing-token-usage-by-api-key-in-little-mungbean/zh/README.md)
 - 2026-12-21 · [Codex 接入 API 后如何切回官方账号登录](articles/how-to-switch-codex-back-to-official-account-login-after-using-an-api/zh/README.md)
 - 2026-12-21 · [Claude Code 与 Claude 桌面版接入 kimi-k3 模型指南](articles/how-to-use-kimi-k3-in-claude-code-and-claude-desktop/zh/README.md)
 - 2026-12-21 · [Claude Code 与 Claude Desktop 接入 deepseek-v4-pro 配置指南](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/zh/README.md)
 - 2026-12-21 · [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
 
 ## 文章目录
+
+### 用量与成本
+
+- [小绿豆按 API Key 查看 Token 用量指南](articles/viewing-token-usage-by-api-key-in-little-mungbean/zh/README.md)
 
 ### Codex
 
