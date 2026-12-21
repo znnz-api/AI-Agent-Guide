@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-f61f75ab0ac0462295c20c07e67f0ed6.html)
 
 # How to Use deepseek-v4-pro with Claude Code and Claude Desktop
 

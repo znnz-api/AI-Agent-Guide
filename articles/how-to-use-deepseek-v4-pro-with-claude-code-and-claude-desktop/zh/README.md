@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-f61f75ab0ac0462295c20c07e67f0ed6.html)
 
 # Claude Code 与 Claude Desktop 接入 deepseek-v4-pro 配置指南
 
