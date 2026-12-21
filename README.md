@@ -3,12 +3,13 @@
 
 **English** · [简体中文](README_ZH.md)
 
-Practical guides and troubleshooting for Codex, Antigravity, Claude Code, model providers, MCP servers and skills.
+Practical guides and troubleshooting for Codex, Claude Code, model providers, MCP servers and skills.
 
 [Little Mungbean](https://mungbean.cc/en/) · [Docs](https://mungbean.cc/en/doc.html) · [Source](https://github.com/znnz-api/Little-Mungbean)
 
 ## Latest updates
 
+- 2026-12-21 · [How to Use kimi-k3 in Claude Code and Claude Desktop](articles/how-to-use-kimi-k3-in-claude-code-and-claude-desktop/en/README.md)
 - 2026-12-21 · [How to Use deepseek-v4-pro with Claude Code and Claude Desktop](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/en/README.md)
 - 2026-12-21 · [Using `deepseek-v4-pro` in Codex](articles/using-deepseek-v4-pro-in-codex/en/README.md)
 
@@ -20,6 +21,7 @@ Practical guides and troubleshooting for Codex, Antigravity, Claude Code, model 
 
 ### Claude
 
+- [How to Use kimi-k3 in Claude Code and Claude Desktop](articles/how-to-use-kimi-k3-in-claude-code-and-claude-desktop/en/README.md)
 - [How to Use deepseek-v4-pro with Claude Code and Claude Desktop](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/en/README.md)
 
 <!-- /moxu:guides -->
