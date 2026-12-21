@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-bee951621e3a4527ab148f0ea6f86d44.html)
 
 # 小绿豆按 API Key 查看 Token 用量指南
 

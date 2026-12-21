@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-bee951621e3a4527ab148f0ea6f86d44.html)
 
 # Viewing Token Usage by API Key in Little Mungbean
 
