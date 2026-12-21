@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-e07dff7d195c499f8cd5c6184bb97db1.html)
 
 # Using `deepseek-v4-pro` in Codex
 

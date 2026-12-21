@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-e07dff7d195c499f8cd5c6184bb97db1.html)
 
 # Codex 中配置并使用 deepseek-v4-pro 指南
 

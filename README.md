@@ -9,6 +9,7 @@ Practical guides and troubleshooting for Codex, Claude Code, model providers, MC
 
 ## Latest updates
 
+- 2026-12-21 · [How to Use deepseek-v4-pro with Claude Code and Claude Desktop](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/en/README.md)
 - 2026-12-21 · [Using `deepseek-v4-pro` in Codex](articles/using-deepseek-v4-pro-in-codex/en/README.md)
 
 ## All guides
@@ -16,5 +17,9 @@ Practical guides and troubleshooting for Codex, Claude Code, model providers, MC
 ### Codex
 
 - [Using `deepseek-v4-pro` in Codex](articles/using-deepseek-v4-pro-in-codex/en/README.md)
+
+### Claude
+
+- [How to Use deepseek-v4-pro with Claude Code and Claude Desktop](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/en/README.md)
 
 <!-- /moxu:guides -->

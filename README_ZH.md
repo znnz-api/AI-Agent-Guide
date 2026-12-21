@@ -9,6 +9,7 @@ Codex、Claude Code、模型接入、MCP 和 Skills 的使用教程与常见问�
 
 ## 最近更新
 
+- 2026-12-21 · [Claude Code 与 Claude Desktop 接入 deepseek-v4-pro 配置指南](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/zh/README.md)
 - 2026-12-21 · [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
 
 ## 文章目录
@@ -16,5 +17,9 @@ Codex、Claude Code、模型接入、MCP 和 Skills 的使用教程与常见问�
 ### Codex
 
 - [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
+
+### Claude
+
+- [Claude Code 与 Claude Desktop 接入 deepseek-v4-pro 配置指南](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/zh/README.md)
 
 <!-- /moxu:guides -->
