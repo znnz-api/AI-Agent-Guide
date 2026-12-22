@@ -9,6 +9,7 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ## 最近更新
 
+- 2026-12-22 · [Codex Desktop 配置自定义 API 供应商指南](articles/configuring-custom-api-providers-for-codex-desktop/zh/README.md)
 - 2026-12-22 · [Claude Code 接入第三方 API 中转站指南](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/zh/README.md)
 - 2026-12-21 · [Codex 接入第三方 API 中转站指南](articles/connecting-codex-to-a-third-party-api-relay/zh/README.md)
 - 2026-12-21 · [小绿豆按 API Key 查看 Token 用量指南](articles/viewing-token-usage-by-api-key-in-little-mungbean/zh/README.md)
@@ -25,6 +26,7 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ### Codex
 
+- [Codex Desktop 配置自定义 API 供应商指南](articles/configuring-custom-api-providers-for-codex-desktop/zh/README.md)
 - [Codex 接入第三方 API 中转站指南](articles/connecting-codex-to-a-third-party-api-relay/zh/README.md)
 - [Codex 接入 API 后如何切回官方账号登录](articles/how-to-switch-codex-back-to-official-account-login-after-using-an-api/zh/README.md)
 - [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
