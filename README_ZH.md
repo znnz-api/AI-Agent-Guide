@@ -9,6 +9,7 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ## 最近更新
 
+- 2026-12-22 · [看起来你粘贴了一段 **小绿豆（Little Mungbean）** 文档的 JSON/上下文片段（包含模型切换、日志、热力图、API 供应商/账号管理、本地协议转换、MCP/Skills 管理以及中英文文档截图索引），但没有附上具体的问题或指令。](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/zh/README.md)
 - 2026-12-21 · [Codex 接入第三方 API 中转站指南](articles/connecting-codex-to-a-third-party-api-relay/zh/README.md)
 - 2026-12-21 · [小绿豆按 API Key 查看 Token 用量指南](articles/viewing-token-usage-by-api-key-in-little-mungbean/zh/README.md)
 - 2026-12-21 · [Codex 接入 API 后如何切回官方账号登录](articles/how-to-switch-codex-back-to-official-account-login-after-using-an-api/zh/README.md)
@@ -17,6 +18,10 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 - 2026-12-21 · [Codex 中配置并使用 deepseek-v4-pro 指南](articles/using-deepseek-v4-pro-in-codex/zh/README.md)
 
 ## 文章目录
+
+### MCP Server
+
+- [看起来你粘贴了一段 **小绿豆（Little Mungbean）** 文档的 JSON/上下文片段（包含模型切换、日志、热力图、API 供应商/账号管理、本地协议转换、MCP/Skills 管理以及中英文文档截图索引），但没有附上具体的问题或指令。](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/zh/README.md)
 
 ### 用量与成本
 
