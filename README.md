@@ -9,6 +9,7 @@ Practical guides for Codex, Claude Code, Claude Desktop, and Antigravity. Learn 
 
 ## Latest updates
 
+- 2026-12-22 · [How to Configure a Custom API Provider for Claude Desktop](articles/how-to-configure-a-custom-api-provider-for-claude-desktop/en/README.md)
 - 2026-12-22 · [Configuring Custom API Providers for Codex Desktop](articles/configuring-custom-api-providers-for-codex-desktop/en/README.md)
 - 2026-12-22 · [Connect Claude Code to Third-Party API Relays](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/en/README.md)
 - 2026-12-21 · [Connecting Codex to a Third-Party API Relay](articles/connecting-codex-to-a-third-party-api-relay/en/README.md)
@@ -33,6 +34,7 @@ Practical guides for Codex, Claude Code, Claude Desktop, and Antigravity. Learn 
 
 ### Claude
 
+- [How to Configure a Custom API Provider for Claude Desktop](articles/how-to-configure-a-custom-api-provider-for-claude-desktop/en/README.md)
 - [Connect Claude Code to Third-Party API Relays](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/en/README.md)
 - [How to Use kimi-k3 in Claude Code and Claude Desktop](articles/how-to-use-kimi-k3-in-claude-code-and-claude-desktop/en/README.md)
 - [How to Use deepseek-v4-pro with Claude Code and Claude Desktop](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/en/README.md)

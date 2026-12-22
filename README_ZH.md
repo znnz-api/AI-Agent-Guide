@@ -9,6 +9,7 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ## 最近更新
 
+- 2026-12-22 · [Claude Desktop 怎么配置自己的 API 供应商？](articles/how-to-configure-a-custom-api-provider-for-claude-desktop/zh/README.md)
 - 2026-12-22 · [Codex Desktop 配置自定义 API 供应商指南](articles/configuring-custom-api-providers-for-codex-desktop/zh/README.md)
 - 2026-12-22 · [Claude Code 接入第三方 API 中转站指南](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/zh/README.md)
 - 2026-12-21 · [Codex 接入第三方 API 中转站指南](articles/connecting-codex-to-a-third-party-api-relay/zh/README.md)
@@ -33,6 +34,7 @@ Codex、Claude Code、Claude Desktop 和 Antigravity 实用指南。按问题查
 
 ### Claude
 
+- [Claude Desktop 怎么配置自己的 API 供应商？](articles/how-to-configure-a-custom-api-provider-for-claude-desktop/zh/README.md)
 - [Claude Code 接入第三方 API 中转站指南](articles/it-looks-like-you-pasted-a-json-context-snippet-from-little-mungbean-doc/zh/README.md)
 - [Claude Code 与 Claude 桌面版接入 kimi-k3 模型指南](articles/how-to-use-kimi-k3-in-claude-code-and-claude-desktop/zh/README.md)
 - [Claude Code 与 Claude Desktop 接入 deepseek-v4-pro 配置指南](articles/how-to-use-deepseek-v4-pro-with-claude-code-and-claude-desktop/zh/README.md)
