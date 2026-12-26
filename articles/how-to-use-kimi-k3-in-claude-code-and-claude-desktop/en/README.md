@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-e8f90e6e5e59442780fea4d8abbc866c.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/claude-code-desktop-kimi-k3.html)
 
 # How to Use kimi-k3 in Claude Code and Claude Desktop
 
@@ -18,7 +18,7 @@ If Claude Code or Claude Desktop isn't installed yet, open Little Mungbean and c
 
 
 
-![One-click installation for Claude Code and Claude Desktop in Little Mungbean](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="One-click installation for Claude Code and Claude Desktop in Little Mungbean" width="460" />
 
 
 
@@ -31,7 +31,7 @@ In Little Mungbean's API provider settings, add a new provider and enter your en
 
 
 
-![Entering the official or third-party endpoint URL and API key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the official or third-party endpoint URL and API key" width="460" />
 
 
 
@@ -43,7 +43,7 @@ Little Mungbean lets you toggle injection per model. Keep `kimi-k3` enabled, and
 
 
 
-![Fetching the model list and enabling injection for the target model](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching the model list and enabling injection for the target model" width="460" />
 
 
 
@@ -58,7 +58,7 @@ Claude uses the `Anthropic Messages` protocol by default. When connecting to cro
 
 
 
-![Toggling local protocol translation for Claude as needed](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Toggling local protocol translation for Claude as needed" width="460" />
 
 
 
@@ -70,7 +70,7 @@ When the status light in the bottom-right corner of the Agent card turns **green
 
 
 
-![Connection succeeded with a green status light on the Agent card](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Connection succeeded with a green status light on the Agent card" width="460" />
 
 
 
@@ -78,7 +78,7 @@ Unlike model-mapping workarounds, Little Mungbean injects model definitions dire
 
 
 
-![Selecting the injected model directly in Claude](https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif?v=8b063feb90cd" alt="Selecting the injected model directly in Claude" width="460" />
 
 
 
@@ -93,7 +93,7 @@ Send a test prompt in Claude, then check two indicators in Little Mungbean:
 
 
 
-![Checking model name, status code, and protocol translation in Request Logs](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Checking model name, status code, and protocol translation in Request Logs" width="460" />
 
 
 

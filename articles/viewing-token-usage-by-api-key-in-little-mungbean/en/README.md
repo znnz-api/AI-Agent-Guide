@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-bee951621e3a4527ab148f0ea6f86d44.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/mungbean-token-usage-by-api-key.html)
 
 # Viewing Token Usage by API Key in Little Mungbean
 
@@ -17,7 +17,7 @@ This guide explains how to view request counts, token usage, and cache hits sepa
 
    
 
-![API provider management card list](https://mungbean.cc/imgs/doc/imgs/EN/API%20Provider%20Management.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Provider%20Management.png?v=73e2d7bfc421" alt="API provider management card list" width="460" />
 
 
 
@@ -29,7 +29,7 @@ This guide explains how to view request counts, token usage, and cache hits sepa
 
    
 
-![Hover over an API provider card to view request count, token usage, and cache hits](https://mungbean.cc/imgs/doc/imgs/EN/API%20Provider%20Usage%20on%20Hover.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Provider%20Usage%20on%20Hover.png?v=996aff832a1d" alt="Hover over an API provider card to view request count, token usage, and cache hits" width="460" />
 
 
 
@@ -38,7 +38,7 @@ This guide explains how to view request counts, token usage, and cache hits sepa
 
    
 
-![Hover over the API usage ring to view usage for the currently selected provider](https://mungbean.cc/imgs/doc/imgs/EN/API%20Usage%20Ring.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Usage%20Ring.png?v=419b921c9ecb" alt="Hover over the API usage ring to view usage for the currently selected provider" width="460" />
 
 
 

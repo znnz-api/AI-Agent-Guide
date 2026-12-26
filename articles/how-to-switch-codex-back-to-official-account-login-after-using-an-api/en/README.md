@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-205cee2f54b44395b69d00da06c0849b.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-switch-back-to-account-login.html)
 
 # How to Switch Codex Back to Official Account Login After Using an API
 
@@ -29,7 +29,7 @@ If you have only configured API providers so far and have not saved an OpenAI ac
 
 
 
-![Add and import entry in Little Mungbean Agent Account Management](https://mungbean.cc/imgs/doc/imgs/EN/Add%20and%20Import%20Agent%20Accounts.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Add%20and%20Import%20Agent%20Accounts.png?v=ea15808a0d10" alt="Add and import entry in Little Mungbean Agent Account Management" width="460" />
 
 
 
@@ -43,7 +43,7 @@ If you have only configured API providers so far and have not saved an OpenAI ac
 
 
 
-![Switching the Codex login account in Agent Account Management](https://mungbean.cc/imgs/doc/imgs/EN/Agent%20Account%20Management.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Agent%20Account%20Management.png?v=f2386619b039" alt="Switching the Codex login account in Agent Account Management" width="460" />
 
 
 
@@ -57,7 +57,7 @@ After switching, verify that account login mode is active using the following UI
 
 
 
-![Confirming account login status and remaining quota via the account quota ring](https://mungbean.cc/imgs/doc/imgs/EN/Account%20Quota%20Ring.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Account%20Quota%20Ring.png?v=cf790f3a2a52" alt="Confirming account login status and remaining quota via the account quota ring" width="460" />
 
 
 

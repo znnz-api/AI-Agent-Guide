@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-e07dff7d195c499f8cd5c6184bb97db1.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-deepseek-v4-pro.html)
 
 # Using `deepseek-v4-pro` in Codex
 
@@ -16,7 +16,7 @@ If Codex is not installed yet, use Little Mungbean's one-click installer to set 
 
 
 
-![One-click installation for Codex CLI and Codex Desktop in Little Mungbean](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="One-click installation for Codex CLI and Codex Desktop in Little Mungbean" width="460" />
 
 
 
@@ -26,7 +26,7 @@ If Codex is not installed yet, use Little Mungbean's one-click installer to set 
 
 
 
-![Entering the API endpoint URL and API key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the API endpoint URL and API key" width="460" />
 
 
 
@@ -35,7 +35,7 @@ If Codex is not installed yet, use Little Mungbean's one-click installer to set 
 
 
 
-![Fetching and selecting models to inject into the Agent](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching and selecting models to inject into the Agent" width="460" />
 
 
 
@@ -48,7 +48,7 @@ Because `deepseek-v4-pro` is not a native OpenAI model family, check the **Local
 
 
 
-![Local protocol conversion toggle in Little Mungbean](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Local protocol conversion toggle in Little Mungbean" width="460" />
 
 
 
@@ -58,7 +58,7 @@ Start and connect Codex from Little Mungbean. The gateway automatically launches
 
 
 
-![Starting Codex and injecting the model list](https://mungbean.cc/imgs/doc/imgs/EN/Start%20Connect%20and%20Inject%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Start%20Connect%20and%20Inject%20Models.png?v=88746eceb801" alt="Starting Codex and injecting the model list" width="460" />
 
 
 
@@ -66,7 +66,7 @@ Check the status light in the lower-right corner of the Codex card. A **green li
 
 
 
-![Green status light confirming Codex is connected to the API](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Green status light confirming Codex is connected to the API" width="460" />
 
 
 
@@ -76,7 +76,7 @@ Open Codex and select `deepseek-v4-pro` directly from the model switcher. Becaus
 
 
 
-![Selecting and switching models directly inside Codex](https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif?v=ec909df315a1" alt="Selecting and switching models directly inside Codex" width="460" />
 
 
 
@@ -87,7 +87,7 @@ Open Codex and select `deepseek-v4-pro` directly from the model switcher. Becaus
 
 
 
-![Verifying model routing and status in Request Logs](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Verifying model routing and status in Request Logs" width="460" />
 
 
 

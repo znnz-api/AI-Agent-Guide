@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-f61f75ab0ac0462295c20c07e67f0ed6.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/claude-code-desktop-deepseek-v4-pro.html)
 
 # How to Use deepseek-v4-pro with Claude Code and Claude Desktop
 
@@ -20,7 +20,7 @@ If either Claude Code or Claude Desktop is missing, use the one-click installer 
 
 
 
-![One-click installation of Claude Code and Claude Desktop in Little Mungbean](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="One-click installation of Claude Code and Claude Desktop in Little Mungbean" width="460" />
 
 
 
@@ -30,7 +30,7 @@ In the API provider settings, select a provider that offers `deepseek-v4-pro` an
 
 
 
-![Entering the API endpoint URL and API key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the API endpoint URL and API key" width="460" />
 
 
 
@@ -42,7 +42,7 @@ Fetching the model list also checks whether your machine can reach the provider�
 
 
 
-![Fetching the model list and choosing which models to add to Claude](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching the model list and choosing which models to add to Claude" width="460" />
 
 
 
@@ -55,7 +55,7 @@ Claude Code and Claude Desktop use the Anthropic Messages protocol by default. P
 
 
 
-![Turning local protocol conversion on or off for the Claude agent](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Turning local protocol conversion on or off for the Claude agent" width="460" />
 
 
 
@@ -65,7 +65,7 @@ Connect the configured API provider to Claude Code or Claude Desktop. Little Mun
 
 
 
-![Green light on the agent card after a successful API connection](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Green light on the agent card after a successful API connection" width="460" />
 
 
 
@@ -75,7 +75,7 @@ Once connected, select `deepseek-v4-pro` from the model picker in Claude Code or
 
 
 
-![Selecting a model added to Claude from the model picker](https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif?v=8b063feb90cd" alt="Selecting a model added to Claude from the model picker" width="460" />
 
 
 
@@ -87,7 +87,7 @@ Send a test prompt in Claude Code or Claude Desktop. As the request goes out, th
 
 
 
-![Checking the model, status code, and protocol conversion status in the request log](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Checking the model, status code, and protocol conversion status in the request log" width="460" />
 
 
 

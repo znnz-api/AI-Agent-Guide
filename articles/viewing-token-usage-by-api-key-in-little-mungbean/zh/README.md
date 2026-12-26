@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-bee951621e3a4527ab148f0ea6f86d44.html)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/mungbean-token-usage-by-api-key.html)
 
 # 小绿豆按 API Key 查看 Token 用量指南
 
@@ -17,7 +17,7 @@
 
    
 
-![API 供应商管理卡片列表](https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E4%BE%9B%E5%BA%94%E5%95%86%E7%AE%A1%E7%90%86.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E4%BE%9B%E5%BA%94%E5%95%86%E7%AE%A1%E7%90%86.png?v=00201772959e" alt="API 供应商管理卡片列表" width="460" />
 
 
 
@@ -29,7 +29,7 @@
 
    
 
-![悬停 API 供应商卡片查看请求数、Token 用量与缓存命中](https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E7%94%A8%E9%87%8F%E7%BB%9F%E8%AE%A1%E6%9F%A5%E7%9C%8B.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E7%94%A8%E9%87%8F%E7%BB%9F%E8%AE%A1%E6%9F%A5%E7%9C%8B.png?v=6ad9548dabbb" alt="悬停 API 供应商卡片查看请求数、Token 用量与缓存命中" width="460" />
 
 
 
@@ -38,7 +38,7 @@
 
    
 
-![悬停 API 用量统计环查看当前选中供应商用量](https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E7%94%A8%E9%87%8F%E7%BB%9F%E8%AE%A1%E7%8E%AF.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/API%20%E7%94%A8%E9%87%8F%E7%BB%9F%E8%AE%A1%E7%8E%AF.png?v=746d3b0d910e" alt="悬停 API 用量统计环查看当前选中供应商用量" width="460" />
 
 
 

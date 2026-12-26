@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-18be403639044eada535aa8aee1ce732.html)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/install-codex-claude-in-china.html)
 
 # 国内如何安装 Codex 与 Claude：使用小绿豆一键安装与配置教程
 

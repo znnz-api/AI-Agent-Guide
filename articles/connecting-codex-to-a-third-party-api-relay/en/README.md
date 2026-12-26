@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-fd7877c4024c4de9a31005a0939a5d74.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-third-party-api.html)
 
 # Connecting Codex to a Third-Party API Relay
 
@@ -23,7 +23,7 @@ Open Little Mungbean and check the status light in the bottom-right corner of th
 
 
 
-![Little Mungbean one-click Codex installation screen](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="Little Mungbean one-click Codex installation screen" width="460" />
 
 
 
@@ -36,7 +36,7 @@ Open Little Mungbean and check the status light in the bottom-right corner of th
 
 
 
-![Entering the third-party relay endpoint URL and API Key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the third-party relay endpoint URL and API Key" width="460" />
 
 
 
@@ -49,7 +49,7 @@ Open Little Mungbean and check the status light in the bottom-right corner of th
 
 
 
-![Fetching and managing the model list injected into Codex](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching and managing the model list injected into Codex" width="460" />
 
 
 
@@ -65,7 +65,7 @@ If the relay serves cross-family models, check the **Local Protocol Conversion**
 
 
 
-![Enabling or disabling Local Protocol Conversion as needed](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Enabling or disabling Local Protocol Conversion as needed" width="460" />
 
 
 
@@ -77,7 +77,7 @@ If the relay serves cross-family models, check the **Local Protocol Conversion**
 
 
 
-![Selecting Codex and the API provider and starting the connection](https://mungbean.cc/imgs/doc/imgs/EN/Start%20Connect%20and%20Inject%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Start%20Connect%20and%20Inject%20Models.png?v=88746eceb801" alt="Selecting Codex and the API provider and starting the connection" width="460" />
 
 
 
@@ -91,7 +91,7 @@ Once connected, verify the setup with these three checks:
 
 
 
-![Agent status light turns green after a successful connection](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Agent status light turns green after a successful connection" width="460" />
 
 
 
@@ -99,7 +99,7 @@ Once connected, verify the setup with these three checks:
 
 
 
-![Switching directly between injected models in Codex](https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif?v=ec909df315a1" alt="Switching directly between injected models in Codex" width="460" />
 
 
 
@@ -107,7 +107,7 @@ Once connected, verify the setup with these three checks:
 
 
 
-![Verifying status codes, tokens, and request endpoints in Request Logs](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Verifying status codes, tokens, and request endpoints in Request Logs" width="460" />
 
 
 

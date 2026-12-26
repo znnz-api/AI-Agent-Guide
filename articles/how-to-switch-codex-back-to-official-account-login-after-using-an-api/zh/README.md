@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-205cee2f54b44395b69d00da06c0849b.html)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/codex-switch-back-to-account-login.html)
 
 # Codex 接入 API 后如何切回官方账号登录
 
@@ -29,7 +29,7 @@
 
 
 
-![小绿豆 Agent 账号添加与导入入口](https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20%E8%B4%A6%E5%8F%B7%E6%B7%BB%E5%8A%A0%E4%B8%8E%E5%AF%BC%E5%85%A5.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20%E8%B4%A6%E5%8F%B7%E6%B7%BB%E5%8A%A0%E4%B8%8E%E5%AF%BC%E5%85%A5.png?v=8dd2117247ea" alt="小绿豆 Agent 账号添加与导入入口" width="460" />
 
 
 
@@ -43,7 +43,7 @@
 
 
 
-![在 Agent 账号管理中切换 Codex 登录账号](https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20%E8%B4%A6%E5%8F%B7%E7%AE%A1%E7%90%86.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20%E8%B4%A6%E5%8F%B7%E7%AE%A1%E7%90%86.png?v=adb4fe55c5ee" alt="在 Agent 账号管理中切换 Codex 登录账号" width="460" />
 
 
 
@@ -57,7 +57,7 @@
 
 
 
-![通过账号额度环确认账号登录状态与剩余额度](https://mungbean.cc/imgs/doc/imgs/ZH/%E8%B4%A6%E5%8F%B7%E9%A2%9D%E5%BA%A6%E6%9F%A5%E8%AF%A2%20%E2%80%A2%20%E8%B4%A6%E5%8F%B7%E9%A2%9D%E5%BA%A6%E7%8E%AF.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/%E8%B4%A6%E5%8F%B7%E9%A2%9D%E5%BA%A6%E6%9F%A5%E8%AF%A2%20%E2%80%A2%20%E8%B4%A6%E5%8F%B7%E9%A2%9D%E5%BA%A6%E7%8E%AF.png?v=81f2c611f920" alt="通过账号额度环确认账号登录状态与剩余额度" width="460" />
 
 
 

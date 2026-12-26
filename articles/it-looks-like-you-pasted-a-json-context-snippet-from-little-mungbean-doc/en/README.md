@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-22f61f752b2a4754ab2875018eea9336.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/claude-code-third-party-api.html)
 
 # Connect Claude Code to Third-Party API Relays
 
@@ -17,7 +17,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
    
 
-![Little Mungbean One-Click Agent Install interface](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="Little Mungbean One-Click Agent Install interface" width="460" />
 
 
 
@@ -26,7 +26,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
    
 
-![Entering the third-party relay endpoint URL and API key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the third-party relay endpoint URL and API key" width="460" />
 
 
 
@@ -35,7 +35,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
    
 
-![Fetching and managing the provider model list](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching and managing the provider model list" width="460" />
 
 
 
@@ -44,7 +44,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
    
 
-![Connection started successfully with the Agent green indicator lit](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Connection started successfully with the Agent green indicator lit" width="460" />
 
 
 
@@ -55,7 +55,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
    
 
-![Local protocol conversion toggle settings](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Local protocol conversion toggle settings" width="460" />
 
 
 
@@ -67,7 +67,7 @@ Use the open-source local AI gateway manager **Little Mungbean** to connect Clau
 
 
 
-![Switching injected models directly in Claude Code](https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif?v=8b063feb90cd" alt="Switching injected models directly in Claude Code" width="460" />
 
 
 

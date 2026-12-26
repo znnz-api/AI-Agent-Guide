@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-fa646d802c494cdbbbee3100903e5837.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-desktop-api-provider.html)
 
 # Configuring Custom API Providers for Codex Desktop
 
@@ -18,7 +18,7 @@ If Codex Desktop is not installed yet, install it directly in Little Mungbean us
 
 
 
-![One-Click Agent Install interface](https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="One-Click Agent Install interface" width="460" />
 
 
 
@@ -28,7 +28,7 @@ Open the API Provider configuration page in Little Mungbean and enter the **Endp
 
 
 
-![Entering the Endpoint URL and API Key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Entering the Endpoint URL and API Key" width="460" />
 
 
 
@@ -40,7 +40,7 @@ Click **Fetch Models** to retrieve the available models from the provider. Click
 
 
 
-![Fetching and managing the model list](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetching and managing the model list" width="460" />
 
 
 
@@ -53,7 +53,7 @@ In Little Mungbean, each Agent has an independent **Local Protocol Conversion** 
 
 
 
-![Local Protocol Conversion toggle settings](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Local Protocol Conversion toggle settings" width="460" />
 
 
 
@@ -65,7 +65,7 @@ In Little Mungbean, each Agent has an independent **Local Protocol Conversion** 
 
 
 
-![Launching the connection and injecting models](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Launching the connection and injecting models" width="460" />
 
 
 
@@ -79,7 +79,7 @@ Once connected, confirm that the configuration is active using the following ind
 
 
 
-![Selecting and switching injected models in Codex](https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif?v=ec909df315a1" alt="Selecting and switching injected models in Codex" width="460" />
 
 
 
@@ -87,7 +87,7 @@ Once connected, confirm that the configuration is active using the following ind
 
 
 
-![Request Logs view](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Request Logs view" width="460" />
 
 
 

@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-18be403639044eada535aa8aee1ce732.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/install-codex-claude-in-china.html)
 
 # How to Install Codex and Claude in China: One-Click Setup and Configuration with Little Mungbean
 

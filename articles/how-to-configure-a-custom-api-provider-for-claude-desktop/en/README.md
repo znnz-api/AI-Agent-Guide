@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-dd12109128144b8da35fd26f56ef4aed.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/claude-desktop-api-provider.html)
 
 # How to Configure a Custom API Provider for Claude Desktop
 
@@ -20,7 +20,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
    
 
-![Enter Endpoint URL and API Key](https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Enter Endpoint URL and API Key" width="460" />
 
 
 
@@ -30,7 +30,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
    
 
-![Fetch and manage the model list](https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetch and manage the model list" width="460" />
 
 
 
@@ -41,7 +41,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
    
 
-![Toggle local protocol conversion as needed](https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Toggle local protocol conversion as needed" width="460" />
 
 
 
@@ -50,7 +50,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
    
 
-![Select Claude Desktop and target API provider](https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20API%20%E4%B8%8E%E8%B4%A6%E5%8F%B7%E5%88%87%E6%8D%A2%20%E2%80%A2%20%E9%80%89%E6%8B%A9%20API%20%E4%BE%9B%E5%BA%94%E5%95%86.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/ZH/Agent%20API%20%E4%B8%8E%E8%B4%A6%E5%8F%B7%E5%88%87%E6%8D%A2%20%E2%80%A2%20%E9%80%89%E6%8B%A9%20API%20%E4%BE%9B%E5%BA%94%E5%95%86.png?v=f405de1cbdbd" alt="Select Claude Desktop and target API provider" width="460" />
 
 
 
@@ -60,7 +60,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
   
 
-![Green status light on the Agent card after connecting](https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Green status light on the Agent card after connecting" width="460" />
 
 
 
@@ -68,7 +68,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
   
 
-![Switch injected models directly in Claude Desktop](https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Claude%20Model%20Selection%20and%20Switching.gif?v=8b063feb90cd" alt="Switch injected models directly in Claude Desktop" width="460" />
 
 
 
@@ -76,7 +76,7 @@ Use the open-source local AI gateway manager **Little Mungbean** ([Website](http
 
   
 
-![Verify request status and usage in Request Logs](https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png)
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Request%20Logs.png?v=27d072ad9560" alt="Verify request status and usage in Request Logs" width="460" />
 
 
 
