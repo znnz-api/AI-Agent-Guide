@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/codex-claude-antigravity-api-setup.html)
 
 # 使用小绿豆（Little Mungbean）统一配置 Codex、Claude 与 Antigravity
 

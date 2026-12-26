@@ -1,4 +1,4 @@
-[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/article-de5e7577d8ae4d39b7115efb549383df.html)
+[返回目录](../../../README_ZH.md) · [English](../en/README.md) · [官网图文版](https://mungbean.cc/zh/blog/codex-setup-in-china.html)
 
 # 国内使用 Codex 配置指南（基于小绿豆 Little Mungbean）
 

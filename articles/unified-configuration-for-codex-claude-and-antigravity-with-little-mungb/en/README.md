@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-claude-antigravity-api-setup.html)
 
 # Unified Configuration for Codex, Claude, and Antigravity with Little Mungbean
 

@@ -1,4 +1,4 @@
-[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/article-de5e7577d8ae4d39b7115efb549383df.html)
+[All guides](../../../README.md) · [简体中文](../zh/README.md) · [Website edition](https://mungbean.cc/en/blog/codex-setup-in-china.html)
 
 # Codex Setup Guide for Users in China (via Little Mungbean)
 
@@ -22,7 +22,7 @@ Select the client you need in Little Mungbean. Both **Codex CLI** and **Codex De
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png" alt="One-click install Codex client" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/One-Click%20Agent%20Installation.png?v=5bdc0ad6ef86" alt="One-click install Codex client" width="460" />
 
 
 
@@ -41,7 +41,7 @@ API KEY ：<替换为对应的密钥>
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png" alt="Enter API Endpoint and API KEY" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/API%20Endpoint%20and%20API%20Key.png?v=919f6c2d6c5e" alt="Enter API Endpoint and API KEY" width="460" />
 
 
 
@@ -50,7 +50,7 @@ API KEY ：<替换为对应的密钥>
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png" alt="Fetch and filter models to inject" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Fetch%20and%20Manage%20Models.png?v=afdc98270a8b" alt="Fetch and filter models to inject" width="460" />
 
 
 
@@ -66,7 +66,7 @@ If you use official account quota, add or import multiple **OpenAI accounts** in
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png" alt="Agent status light turns green after connecting and injecting models" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Successful%20API%20Connection%20with%20Green%20Agent%20Light.png?v=986e0aaaa602" alt="Agent status light turns green after connecting and injecting models" width="460" />
 
 
 
@@ -89,7 +89,7 @@ After connecting, check the **status light** and **activity dot** at the bottom-
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif" alt="Select and switch injected models directly in Codex" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Codex%20Model%20Selection%20and%20Switching.gif?v=ec909df315a1" alt="Select and switch injected models directly in Codex" width="460" />
 
 
 
@@ -99,7 +99,7 @@ After connecting, check the **status light** and **activity dot** at the bottom-
 
 
 
-<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png" alt="Toggle local protocol translation for Codex as needed" width="460" />
+<img src="https://mungbean.cc/imgs/doc/imgs/EN/Local%20Protocol%20Conversion.png?v=9fd4cae3714f" alt="Toggle local protocol translation for Codex as needed" width="460" />
 
 
 
